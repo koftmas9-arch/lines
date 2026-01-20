@@ -1,20 +1,35 @@
+import java.util.Arrays;
+
 public class Main {
     public static void main(String[] args) {
-        var point1 = new Point(1,3);
-        var point2 = new Point(5,8);
-        var point3 = new Point(10,11);
-        var point4 = new Point(15,19);
+        var point1 = new Point(1,5);
+        var point2 = new Point(2,8);
+        var point3 = new Point(5,3);
+        var point4 = new Point(8,9);
 
-        var line1 = new Line(point1, point2);
-        var line2 = new Line(point3, point4);
-        var line3 = new Line(point2, point3);
+        var polyLine = new PolyLine(new Point[]{point1, point2, point3, point4});
+        var lines = polyLine.getLines();
+        var lineLength = polyLine.getLength();
+        System.out.println("Кривая: " + polyLine);
+        System.out.println("Длина кривой: " + lineLength);
+        System.out.println("Линии кривой: " + Arrays.toString(lines));
+        double length = 0;
+        for (var line : lines) {
+            length += line.getLength();
+        }
+        System.out.println("Длины равны: " + (length == lineLength));
+        System.out.println();
 
-        System.out.println(line3);
-        line3.getStart().setX(7);
-        line3.getStart().setY(9);
-        line3.getEnd().setX(17);
-        line3.getEnd().setY(19);
-        System.out.println(line3);
-        System.out.println("Общая сумма длин: " + (line1.getLength() + line2.getLength() + line3.getLength()));
+        point2.setX(12);
+        lines = polyLine.getLines();
+        lineLength = polyLine.getLength();
+        System.out.println("Кривая: " + polyLine);
+        System.out.println("Длина кривой: " + lineLength);
+        System.out.println("Линии кривой: " + Arrays.toString(lines));
+        length = 0;
+        for (var line : lines) {
+            length += line.getLength();
+        }
+        System.out.println("Длины равны: " + (length == lineLength));
     }
 }
