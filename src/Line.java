@@ -1,6 +1,6 @@
 import java.util.Objects;
 
-public class Line {
+public class Line implements Measurable {
 
     private Point start;
     private Point end;

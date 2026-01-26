@@ -1,13 +1,10 @@
 import java.util.Arrays;
 
-public class PolyLine {
+public class PolyLine implements Measurable{
 
-    private Point[] points;
+    Point[] points;
 
-    public PolyLine() {
-    }
-
-    public PolyLine(Point[] points) {
+    public PolyLine(Point... points) {
         this.points = points;
     }
 
