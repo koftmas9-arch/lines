@@ -1,3 +1,5 @@
+package ru.stepup.main;
+
 import ru.stepup.geometry.ClosedPolyLine;
 import ru.stepup.geometry.Measurable;
 import ru.stepup.geometry.Point;
