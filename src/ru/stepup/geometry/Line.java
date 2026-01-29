@@ -1,3 +1,5 @@
+package ru.stepup.geometry;
+
 import java.util.Objects;
 
 public class Line implements Measurable {

@@ -1,3 +1,5 @@
+package ru.stepup.geometry;
+
 import java.util.Objects;
 
 public class Point3D extends Point {

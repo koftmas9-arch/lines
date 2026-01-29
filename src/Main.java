@@ -1,3 +1,8 @@
+import ru.stepup.geometry.ClosedPolyLine;
+import ru.stepup.geometry.Measurable;
+import ru.stepup.geometry.Point;
+import ru.stepup.geometry.PolyLine;
+
 public class Main {
 
     public static void main(String[] args) {

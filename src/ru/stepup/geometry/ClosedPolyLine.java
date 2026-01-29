@@ -1,3 +1,4 @@
+package ru.stepup.geometry;
 
 public class ClosedPolyLine extends PolyLine {
 

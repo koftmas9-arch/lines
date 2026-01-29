@@ -1,3 +1,5 @@
+package ru.stepup.geometry;
+
 import java.util.Arrays;
 
 public class PolyLine implements Measurable{
