@@ -39,7 +39,11 @@ public class PolyLine implements Measurable{
         if (this == o) return true;
         if (o == null || getClass() != o.getClass()) return false;
         PolyLine polyLine = (PolyLine) o;
-        return Objects.deepEquals(points, polyLine.points);
+        if (points.length != polyLine.points.length) return false;
+        for (int i = 0; i < points.length; i++) {
+            if (!Objects.equals(points[i], polyLine.points[i])) return false;
+        }
+        return true;
     }
 
     @Override
