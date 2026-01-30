@@ -8,17 +8,22 @@ import ru.stepup.geometry.PolyLine;
 public class Main {
 
     public static void main(String[] args) {
-        var point1 = new Point(1,5);
-        var point2 = new Point(2,8);
-        var point3 = new Point(5,3);
-        var point4 = new Point(8,9);
+        Point point1 = new Point(0, 0);
+        java.awt.Point point2 = new java.awt.Point(0, 0);
+        System.out.println(point1);
+        System.out.println(point2);
+    }
 
-        var polyLine = new PolyLine(point1, point2, point3, point4);
-        var closedPolyLine = new ClosedPolyLine(point1, point2, point3, point4);
+    public static double pow(String x, String y) {
+        return pow(parseInt(x), parseInt(y));
+    }
 
-        System.out.println("Длина ломаной: " + polyLine.getLength());
-        System.out.println("Длина замкнутой ломаной: " + closedPolyLine.getLength());
-        System.out.println("Общая длина: " + getLength(polyLine, closedPolyLine));
+    public static double pow(int x, int y) {
+        return Math.pow(x, y);
+    }
+
+    public static int parseInt(String s) {
+        return Integer.parseInt(s);
     }
 
     public static double getLength(Measurable... measurables) {

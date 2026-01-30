@@ -47,6 +47,12 @@ public class Line implements Measurable {
     }
 
     @Override
+    protected Line clone() throws CloneNotSupportedException {
+        super.clone();
+        return new Line(start.clone(), end.clone());
+    }
+
+    @Override
     public int hashCode() {
         return Objects.hash(start, end);
     }

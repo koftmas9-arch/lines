@@ -42,6 +42,12 @@ public class Point {
     }
 
     @Override
+    protected Point clone() throws CloneNotSupportedException {
+        super.clone();
+        return new Point(x, y);
+    }
+
+    @Override
     public int hashCode() {
         return Objects.hash(x, y);
     }
